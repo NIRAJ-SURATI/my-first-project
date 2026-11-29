@@ -1,0 +1,33 @@
+
+/* Basic website styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #101010;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #d4af72;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #bbbbbb;
+    font-size: 16px;
+    line-height: 1.6;
+}
