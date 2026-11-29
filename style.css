@@ -132,3 +132,15 @@ body {
     letter-spacing: 1px;
     color: #ffffff;
 }
+
+.hero h1 {
+    background: linear-gradient(
+        90deg,
+        #fff1c1,
+        #d4af72,
+        #fff1c1
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
