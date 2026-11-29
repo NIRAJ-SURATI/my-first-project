@@ -189,3 +189,28 @@ body {
         ),
         #101010;
 }
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 20px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+        letter-spacing: -1px;
+    }
+
+    .hero h2 {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .description {
+        font-size: 14px;
+    }
+
+    .main-btn {
+        padding: 13px 25px;
+        font-size: 13px;
+    }
+}
