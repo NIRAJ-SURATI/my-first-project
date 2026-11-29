@@ -76,3 +76,40 @@ p {
 .main-btn:active {
     transform: scale(0.95);
 }
+
+
+/* Luxury Layout */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #101010;
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+}
+
+.content {
+    max-width: 800px;
+}
+
+.tagline {
+    color: #d4af72;
+    letter-spacing: 5px;
+    font-size: 13px;
+}
+
+.description {
+    color: #bbbbbb;
+    line-height: 1.8;
+}
