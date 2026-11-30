@@ -477,3 +477,40 @@ html {
     line-height: 1.8;
     font-size: 16px;
 }
+
+/* Premium Contact Section */
+
+.contact-section {
+    min-height: 60vh;
+    padding: 100px 25px;
+    text-align: center;
+    background: #101010;
+}
+
+.contact-section h2 {
+    color: #d4af72;
+    font-size: 38px;
+    margin: 20px 0;
+}
+
+.contact-section p {
+    color: #bbbbbb;
+    line-height: 1.8;
+}
+
+.contact-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 35px;
+    border: 1px solid #d4af72;
+    border-radius: 30px;
+    color: #d4af72;
+    text-decoration: none;
+    transition: 0.4s ease;
+}
+
+.contact-btn:hover {
+    background: #d4af72;
+    color: #101010;
+    box-shadow: 0 0 25px rgba(212,175,114,0.3);
+}
