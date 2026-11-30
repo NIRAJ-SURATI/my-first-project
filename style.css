@@ -312,3 +312,15 @@ body {
     margin: 0;
     padding: 30px 20px;
 }
+
+@media (max-width: 600px) {
+    .cards-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 0 15px;
+    }
+
+    .cards-grid .glass-card {
+        max-width: 100%;
+    }
+}
