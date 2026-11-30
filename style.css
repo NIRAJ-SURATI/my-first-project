@@ -346,3 +346,16 @@ body {
 .cards-grid .glass-card:hover h3 {
     letter-spacing: 2px;
 }
+
+.card-icon {
+    font-size: 32px;
+    color: #d4af72;
+    margin-bottom: 18px;
+    display: inline-block;
+    transition: all 0.4s ease;
+}
+
+.cards-grid .glass-card:hover .card-icon {
+    transform: scale(1.2) rotate(8deg);
+    text-shadow: 0 0 20px rgba(212, 175, 114, 0.6);
+}
