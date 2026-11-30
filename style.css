@@ -448,3 +448,9 @@ body {
         font-size: 11px;
     }
 }
+
+/* Smooth Navigation Scrolling */
+
+html {
+    scroll-behavior: smooth;
+}
