@@ -454,3 +454,26 @@ body {
 html {
     scroll-behavior: smooth;
 }
+
+/* About Section */
+
+.about-section {
+    min-height: 60vh;
+    padding: 100px 25px;
+    text-align: center;
+    background: #151515;
+}
+
+.about-section h2 {
+    color: #d4af72;
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+.about-section p {
+    color: #bbbbbb;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 16px;
+}
