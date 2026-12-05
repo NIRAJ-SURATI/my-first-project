@@ -640,3 +640,22 @@ body {
     background-size: 200% 200%;
     animation: backgroundGlow 8s ease-in-out infinite alternate;
 }
+
+/* Mobile Touch Effects */
+@media (hover: none) and (pointer: coarse) {
+
+    .glass-card:active {
+        transform: scale(0.96);
+        border-color: #d4af72;
+        box-shadow: 0 0 25px rgba(212, 175, 114, 0.35);
+        transition: 0.2s ease;
+    }
+
+    .main-btn:active,
+    .contact-btn:active {
+        transform: scale(0.94);
+        background: #d4af72;
+        color: #101010;
+        box-shadow: 0 0 25px rgba(212, 175, 114, 0.4);
+    }
+}
