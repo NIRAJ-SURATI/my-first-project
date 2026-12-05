@@ -625,3 +625,18 @@ body {
         background-position: 100% 100%;
     }
 }
+
+/* Visible Golden Glow */
+.about-section,
+.contact-section {
+    background:
+        radial-gradient(
+            circle at 50% 50%,
+            rgba(212, 175, 114, 0.18),
+            transparent 65%
+        ),
+        #151515;
+
+    background-size: 200% 200%;
+    animation: backgroundGlow 8s ease-in-out infinite alternate;
+}
