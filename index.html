@@ -5,121 +5,176 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Niraj Surati — Design, creativity and innovation. Explore my digital portfolio and creative work.">
+    <meta name="theme-color" content="#101010">
 
-    <title>Niraj's Website</title>
+    <title>Niraj Surati | Creative Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-<nav class="navbar">
-    <div class="logo">NIRAJ.</div>
 
-    <div class="nav-links">
-        <a href="#home">Home</a>
-       <a href="#about">About</a>
-        <a href="#services">Services</a>
-    </div>
-</nav>
+    <nav class="navbar" aria-label="Main navigation">
+        <a class="logo" href="#home">NIRAJ.</a>
 
-  <section class="hero" id="home">
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
 
-    <div class="content">
+    <main>
 
-      <p class="tagline">WELCOME TO MY WORLD</p>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-glow"></div>
 
-      <h1>I'm Niraj Surati.</h1>
+            <div class="content">
+                <p class="tagline">WELCOME TO MY WORLD</p>
 
-      <h2>Design. Creativity. Innovation.</h2>
+                <h1>I'm Niraj Surati.</h1>
 
-      <p class="description">
-        Creating meaningful digital experiences
-        with creativity and technology.
-      </p>
+                <h2>Design. Creativity. Innovation.</h2>
 
-      <button class="main-btn">
-        Explore My Work
-      </button>
-<div class="cards-grid" id="services">
+                <p class="description">
+                    Creating meaningful digital experiences
+                    with creativity and technology.
+                </p>
 
-    <div class="glass-card">
-    <div class="card-icon">✦</div>
-        <h3>Design</h3>
-        <p>Creative ideas and beautiful designs.</p>
-    </div>
+                <a class="main-btn" href="#services">
+                    Explore My Work
+                </a>
+            </div>
+        </section>
 
-    <div class="glass-card">
-    <div class="card-icon">&lt;/&gt;</div>
-        <h3>Development</h3>
-        <p>Building modern digital experiences.</p>
-    </div>
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <p class="tagline">GET TO KNOW ME</p>
+            <h2>About Me</h2>
 
-    <div class="glass-card">
-    <div class="card-icon">✧</div>
-        <h3>Innovation</h3>
-        <p>Turning imagination into reality.</p>
-    </div>
+            <p>
+                I'm Niraj Surati, a creative mind passionate
+                about design, technology and innovation.
+                I enjoy exploring ideas and turning them
+                into meaningful digital experiences.
+            </p>
+        </section>
 
-</div>
-    </div>
+        <!-- Services Section -->
+        <section class="services-section" id="services">
+            <p class="tagline">WHAT I DO</p>
+            <h2 class="section-title">My Creative World</h2>
 
-  </section>
-<section class="contact-section" id="contact">
-    <p class="tagline">LET'S CONNECT</p>
-    <h2>Have a Project in Mind?</h2>
-    <p>Let's create something amazing together.</p>
+            <div class="cards-grid">
 
-    <a href="mailto:your-email@gmail.com" class="contact-btn">
-        Contact Me
-    </a>
-<div class="social-links">
-   <a href="https://www.instagram.com/niraj._.surati/" class="social-icon" target="_blank">◎</a>
-    <a href="https://github.com/NIRAJ-SURATI" class="social-icon" target="_blank">&lt;/&gt;</a>
-    <a href="mailto:Surtiniraj92@gmail.com" class="social-icon">✉</a>
-</div>
-</section>
-<section class="about-section" id="about">
-    <h2>About Me</h2>
-    <p>
-        I'm Niraj Surati, a creative mind passionate
-        about design, technology and innovation.
-    </p>
-</section>
-<script>
-const cards = document.querySelectorAll('.glass-card');
+                <article class="glass-card">
+                    <div class="card-icon" aria-hidden="true">✦</div>
+                    <h3>Design</h3>
+                    <p>Creative ideas and beautiful designs.</p>
+                </article>
 
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add('show');
+                <article class="glass-card">
+                    <div class="card-icon" aria-hidden="true">&lt;/&gt;</div>
+                    <h3>Development</h3>
+                    <p>Building modern digital experiences.</p>
+                </article>
+
+                <article class="glass-card">
+                    <div class="card-icon" aria-hidden="true">✧</div>
+                    <h3>Innovation</h3>
+                    <p>Turning imagination into reality.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <p class="tagline">LET'S CONNECT</p>
+
+            <h2>Have a Project in Mind?</h2>
+
+            <p>Let's create something amazing together.</p>
+
+            <a href="mailto:Surtiniraj92@gmail.com" class="contact-btn">
+                Contact Me
+            </a>
+
+            <div class="social-links">
+                <a
+                    href="https://www.instagram.com/niraj._.surati/"
+                    class="social-icon"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram"
+                >◎</a>
+
+                <a
+                    href="https://github.com/NIRAJ-SURATI"
+                    class="social-icon"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="GitHub"
+                >&lt;/&gt;</a>
+
+                <a
+                    href="mailto:Surtiniraj92@gmail.com"
+                    class="social-icon"
+                    aria-label="Email"
+                >✉</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <h2>NIRAJ.</h2>
+
+        <p>Design. Creativity. Innovation.</p>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-line"></div>
+
+        <p class="copyright">
+            © 2026 NIRAJ. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script>
+        // Reveal service cards when they enter the screen
+        const cards = document.querySelectorAll(".glass-card");
+
+        if ("IntersectionObserver" in window) {
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("show");
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.15
+            });
+
+            cards.forEach(card => observer.observe(card));
+        } else {
+            cards.forEach(card => card.classList.add("show"));
         }
-    });
-});
-
-cards.forEach(card => {
-    observer.observe(card);
-});
-</script>
-<footer class="footer">
-
-    <h2>NIRAJ.</h2>
-
-    <p>Design. Creativity. Innovation.</p>
-
-    <div class="footer-links">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#contact">Contact</a>
-    </div>
-
-    <div class="footer-line"></div>
-
-    <p class="copyright">
-        © 2026 NIRAJ. All Rights Reserved.
-    </p>
-
-</footer>
+    </script>
 
 </body>
-
 </html>
